@@ -1,0 +1,90 @@
+# ============================================================
+#  Data Cleaning & Reporting Automation - Configuration File
+# ============================================================
+
+# --- Global Settings ---
+pipeline:
+  name: "Sales Data Pipeline"
+  version: "1.0"
+  encoding: "utf-8"
+  decimal_separator: "."
+  thousands_separator: ","
+
+# --- Missing Value Handling ---
+# Strategies: mean | median | mode | drop | ffill | bfill | fill:<value>
+missing_values:
+  default_strategy: "median"        # fallback for numeric columns
+  default_string_strategy: "mode"   # fallback for string columns
+  drop_row_threshold: 0.6           # drop row if >60% of columns are missing
+  drop_col_threshold: 0.9           # drop column if >90% values are missing
+
+  # Per-column overrides
+  column_strategies:
+    Age: "median"
+    Salary: "median"
+    Department: "mode"
+    Email: "fill:unknown@company.com"
+    Phone: "fill:N/A"
+    Rating: "mean"
+    JoinDate: "ffill"
+    Region: "mode"
+    Sales: "median"
+    Discount: "fill:0"
+
+# --- Duplicate Handling ---
+duplicates:
+  enabled: true
+  subset: []                        # empty = use all columns; or list specific columns
+  keep: "first"                     # first | last | false (drop all)
+
+# --- Outlier Handling ---
+outliers:
+  enabled: true
+  method: "iqr"                     # iqr | zscore
+  iqr_multiplier: 1.5
+  zscore_threshold: 3.0
+  action: "cap"                     # cap | drop | flag
+  columns:
+    - Salary
+    - Sales
+    - Rating
+    - Discount
+    - Age
+
+# --- Data Type Standardization ---
+dtypes:
+  Age: "int"
+  Salary: "float"
+  Sales: "float"
+  Rating: "float"
+  Discount: "float"
+  JoinDate: "datetime"
+  IsActive: "bool"
+
+# --- String Normalization ---
+string_normalization:
+  strip_whitespace: true
+  title_case_columns:
+    - Department
+    - Region
+    - Name
+  lowercase_columns:
+    - Email
+  uppercase_columns: []
+
+# --- Column Renaming ---
+rename_columns: {}
+  # OldName: NewName
+  # emp_name: Name
+
+# --- Report Settings ---
+report:
+  title: "Data Quality & Cleaning Report"
+  subtitle: "Automated Pipeline Summary"
+  theme_color: "#6C63FF"
+  logo: ""
+  formats:
+    - html
+    - excel
+  max_preview_rows: 20
+  chart_dpi: 150

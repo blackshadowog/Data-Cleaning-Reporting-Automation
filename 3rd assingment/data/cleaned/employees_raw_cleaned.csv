@@ -1,0 +1,301 @@
+Name,Age,Department,Region,Salary,Sales,Rating,Discount,JoinDate,Email,Phone,IsActive
+Ivy Taylor,33.0,Finance,South,62121.11,129893.81,4.0,0.282,2022-12-27,ivy.taylor@company.org,(766) 162-7342,False
+Tina Taylor,43.0,Finance,North,92920.74,23365.11,3.5,0.198,2022-12-27,tina.taylor@yahoo.com,N/A,False
+Tina Thomas,46.0,Sales,South,85440.18,8294.41,2.4,0.025,,tina.thomas@outlook.com,(357) 489-3527,False
+Ivy Anderson,52.0,Sales,South,72289.67,7217.47,3.9,0.189,,ivy.anderson@outlook.com,(499) 133-5503,False
+Rachel Miller,32.0,Sales,North,71935.71,34501.82,3.4,0.216,,rachel.miller@outlook.com,+1-831-594-8993,False
+Mia Anderson,58.0,Engineering,North,81192.8,6215.73,4.5,0.303,2020-12-27,unknown@company.com,8082775755,True
+Bob Thomas,43.0,Finance,West,91120.58,21258.86,1.3,0.002,,bob.thomas@yahoo.com,(800) 664-6730,True
+Sam Johnson,43.0,Sales,West,76310.22,21209.16,4.5,0.09,2022-04-08,sam.johnson@yahoo.com,(257) 338-4584,True
+Alice Johnson,32.0,Finance,South,43701.35,80450.92,1.4,0.114,,alice.johnson@gmail.com,6713456100,False
+Quinn Taylor,51.0,Sales,East,77809.07,25604.91,1.6,0.35,,quinn.taylor@gmail.com,+1-303-362-4787,False
+Olivia Jones,54.0,Marketing,South,66215.33,8972.23,1.1,0.0,,olivia.jones@gmail.com,(803) 847-7291,True
+David Thomas,36.0,Finance,South,66215.33,88780.35,1.7,0.184,2020-06-01,david.thomas@yahoo.com,(795) 102-2526,False
+Eve Brown,22.0,Hr,South,57079.2,3440.52,3.112820512820513,0.305,,eve.brown@outlook.com,2222424647,True
+Tina Anderson,41.0,Marketing,North,47631.38,13138.08,4.9,0.286,2017-03-11,tina.anderson@yahoo.com,6211948762,False
+Bob Williams,38.0,Sales,West,70808.93,6657.3,3.112820512820513,0.094,,bob.williams@gmail.com,6348069402,True
+Bob Martinez,30.0,Sales,South,67111.89,77699.5,3.5,0.207,,bob.martinez@outlook.com,4494390866,True
+Alice Miller,50.0,Engineering,West,82107.63,9802.93,3.112820512820513,0.235,,alice.miller@gmail.com,6809572825,True
+Jack Wilson,22.0,Finance,South,46561.02,142509.64500000002,3.3,0.256,,jack.wilson@outlook.com,(264) 914-9756,True
+Bob Jones,25.0,Sales,East,62934.74,47159.98,1.4,0.07,,bob.jones@gmail.com,(811) 497-7431,False
+Noah Miller,61.0,Engineering,West,61253.8,13212.13,4.5,0.26,,noah.miller@gmail.com,+1-708-455-9568,True
+Mia Anderson,24.0,Sales,West,54615.73,142509.64500000002,3.3,0.155,,unknown@company.com,+1-590-642-5888,True
+Bob Jones,53.0,Marketing,North,111117.56124999998,69306.81,4.3,0.216,,bob.jones@yahoo.com,8253155872,False
+Paul Wilson,54.0,Hr,West,51335.61,43445.12,2.9,0.071,,paul.wilson@company.org,9905483006,True
+Frank Williams,49.0,Engineering,South,43144.6,51242.21,4.8,0.0,,frank.williams@company.org,(363) 202-5060,True
+Karen Jackson,23.0,Engineering,South,52124.53,9369.98,1.4,0.196,,karen.jackson@outlook.com,+1-918-931-9796,True
+Leo Anderson,54.0,Sales,South,87280.69,114165.74,3.7,0.2,,leo.anderson@yahoo.com,+1-567-868-4087,True
+Eve Harris,43.0,Sales,West,68662.35,122844.43,2.9,0.238,2021-03-14,eve.harris@yahoo.com,+1-764-211-3879,True
+Leo Thomas,42.0,Sales,South,66473.73,37170.62,1.9,0.014,,leo.thomas@outlook.com,(668) 209-3219,False
+Quinn Smith,47.0,Finance,South,78943.41,26537.89,1.2,0.286,,quinn.smith@gmail.com,5558302256,False
+Eve White,47.0,Sales,South,51085.82,25388.9,4.2,0.052,,eve.white@outlook.com,+1-782-129-3846,False
+Paul Smith,50.0,Marketing,West,63928.54,132627.8,4.7,0.225,,paul.smith@company.org,(612) 627-5558,False
+Bob Smith,79.5,Hr,South,80415.18,-10000.0,1.0,0.219,,bob.smith@outlook.com,2726990714,True
+Tina Miller,60.0,Engineering,West,64657.71,29968.21,3.8,0.205,,tina.miller@outlook.com,(786) 341-8803,True
+Leo Williams,29.0,Engineering,East,111117.56124999998,41635.77,1.7,0.087,,leo.williams@yahoo.com,8846309036,True
+Rachel White,38.0,Sales,East,51187.74,30093.89,2.0,0.304,2022-11-06,rachel.white@company.org,+1-725-120-1145,True
+Bob Wilson,46.0,Finance,North,60453.77,6636.43,4.7,0.029,,bob.wilson@gmail.com,7745614646,True
+Ivy Davis,44.0,Finance,West,63042.32,44735.69,1.4,0.014,2024-04-23,ivy.davis@company.org,N/A,False
+Mia White,54.0,Finance,North,66215.33,27687.83,2.7,0.17,,mia.white@yahoo.com,4035761595,False
+Karen Anderson,44.0,Sales,East,67165.32,37157.88,2.3,0.037,2022-04-04,karen.anderson@gmail.com,+1-708-312-8875,False
+Frank Moore,45.0,Sales,East,90942.92,42721.36,4.8,0.342,,frank.moore@company.org,(335) 707-4705,True
+Hank Garcia,44.0,Hr,West,42576.7,56831.65,4.6,0.011,,hank.garcia@company.org,+1-884-149-1104,True
+Alice Davis,55.0,Engineering,North,50450.63,9702.73,1.9,0.233,,alice.davis@gmail.com,(900) 210-8892,False
+Rachel Martinez,49.0,Finance,East,23565.42,1136.28,3.6,0.09,,rachel.martinez@company.org,N/A,True
+Sam Jackson,55.0,Sales,West,78635.14,33416.02,1.6,0.327,,sam.jackson@gmail.com,4297096148,False
+Mia Harris,29.0,Engineering,North,65820.29,42386.38,3.8,0.031,,mia.harris@yahoo.com,(354) 453-1402,False
+David Martinez,29.0,Hr,South,37732.75,19837.46,4.3,0.296,,david.martinez@company.org,(502) 256-4214,True
+Olivia Garcia,57.0,Hr,South,71598.77,11652.51,4.0,0.182,,olivia.garcia@yahoo.com,(408) 871-9866,False
+Karen White,27.0,Sales,West,49885.01,34494.4,3.7,0.049,2022-05-02,karen.white@yahoo.com,2809000407,True
+Mia Taylor,28.0,Sales,South,37385.94,8435.15,4.3,0.342,2023-05-10,mia.taylor@gmail.com,+1-297-971-1751,False
+Olivia Martinez,58.0,Finance,South,72230.81,25458.24,4.5,0.043,,olivia.martinez@outlook.com,+1-907-343-1807,False
+Noah Williams,39.0,Finance,East,80583.59,43522.65,1.5,0.037,2018-07-15,noah.williams@gmail.com,2786170238,True
+Hank Wilson,43.0,Finance,South,67043.31,22223.07,1.3,0.341,2018-07-15,hank.wilson@outlook.com,3035438246,False
+Paul Smith,25.0,Hr,West,60517.35,14912.73,2.6,0.189,,paul.smith@gmail.com,9176795461,False
+Grace Martin,28.0,Hr,South,68896.25,40682.52,3.0,0.181,,grace.martin@yahoo.com,(964) 631-4621,False
+David Williams,45.0,Sales,South,83968.44,22555.74,1.2,0.0,,david.williams@outlook.com,(477) 147-2218,False
+Jack Thomas,43.0,Hr,West,73963.97,126196.27,3.112820512820513,0.338,,jack.thomas@yahoo.com,3599732557,True
+Carol Taylor,28.0,Sales,West,55455.36,15016.31,2.1,0.213,,carol.taylor@company.org,8401867536,False
+Quinn Moore,31.0,Sales,North,56450.98,38027.36,1.7,0.011,,quinn.moore@company.org,(522) 962-8389,False
+Rachel Taylor,43.0,Engineering,East,75276.03,5367.15,2.2,0.004,2021-10-24,unknown@company.com,5427620889,False
+Eve White,26.0,Engineering,South,50078.09,7498.84,5.0,0.17,,eve.white@company.org,3992549954,True
+Sam Moore,41.0,Engineering,South,34163.58,3471.6,3.8,0.174,,sam.moore@outlook.com,N/A,True
+Hank Moore,46.0,Finance,East,82552.16,30995.38,5.0,0.339,,hank.moore@gmail.com,7253763817,True
+Jack Wilson,54.0,Sales,West,66215.33,995.37,3.5,0.191,,jack.wilson@outlook.com,(720) 675-4389,True
+Olivia Garcia,56.0,Finance,South,41519.55,654.36,4.0,0.133,,olivia.garcia@company.org,+1-213-635-2744,False
+Bob Martinez,43.0,Finance,North,70834.99,6818.98,1.2,0.299,,bob.martinez@outlook.com,2126625486,False
+Noah Anderson,53.0,Engineering,East,102093.46,1285.71,3.5,0.114,,noah.anderson@yahoo.com,8524483444,False
+Ivy Jackson,50.0,Hr,East,39399.43,42962.03,1.7,0.184,,ivy.jackson@outlook.com,+1-719-746-1511,False
+Alice Taylor,26.0,Sales,West,86227.35,51641.16,3.5,0.307,,alice.taylor@yahoo.com,(315) 521-8220,False
+Mia Johnson,53.0,Engineering,West,61081.74,1705.38,2.7,0.257,2022-10-21,mia.johnson@gmail.com,(566) 888-4401,False
+Grace Martinez,45.0,Hr,South,75589.71,17932.26,4.2,0.162,,grace.martinez@company.org,N/A,True
+David Johnson,56.0,Sales,West,52527.63,48939.97,1.1,0.014,,david.johnson@company.org,+1-450-147-8729,False
+Quinn Harris,50.0,Marketing,North,71913.18,55143.84,1.2,0.211,,quinn.harris@yahoo.com,5696710765,True
+Hank Thomas,48.0,Hr,South,56521.31,59643.54,4.1,0.216,,hank.thomas@company.org,(641) 769-3703,False
+Mia Smith,43.0,Sales,West,76055.0,101425.25,4.8,0.0,,mia.smith@company.org,(464) 517-7357,False
+Ivy Harris,58.0,Engineering,East,60737.27,113537.57,4.7,0.301,2022-02-22,ivy.harris@outlook.com,(349) 164-3739,True
+Olivia Davis,25.0,Finance,South,55750.4,10010.15,1.1,0.009,2021-04-28,olivia.davis@yahoo.com,7637805902,False
+Hank Moore,43.0,Engineering,West,66215.33,27143.81,3.112820512820513,0.01,,hank.moore@outlook.com,4923823693,False
+Karen Moore,32.0,Engineering,North,66364.48,43780.45,3.112820512820513,0.271,,karen.moore@company.org,(921) 778-7481,False
+Noah Smith,22.0,Engineering,South,56898.82,41602.21,4.5,0.075,2018-02-01,noah.smith@yahoo.com,(508) 530-2654,False
+Alice Martinez,49.0,Sales,West,58064.36,37018.8,1.5,0.349,,alice.martinez@company.org,(821) 621-4090,True
+Frank Johnson,43.0,Engineering,West,102662.97,64052.15,3.7,0.18,,frank.johnson@company.org,(529) 497-5430,True
+Tina Harris,55.0,Hr,North,58978.98,32806.07,2.8,0.247,,tina.harris@company.org,(910) 760-3838,True
+Olivia Wilson,35.0,Finance,East,78451.28,48388.78,3.112820512820513,0.315,2020-11-11,olivia.wilson@company.org,+1-224-338-9872,False
+Carol Miller,40.0,Engineering,West,68853.69,45019.94,1.5,0.046,,carol.miller@yahoo.com,+1-759-600-4015,False
+Frank Jones,32.0,Sales,South,26769.88,123164.64,4.4,0.108,,frank.jones@gmail.com,3737739017,False
+David Jackson,24.0,Finance,South,51089.15,9520.12,3.7,0.243,,unknown@company.com,(373) 801-7237,False
+Rachel Jones,54.0,Marketing,West,74270.86,46541.65,2.0,0.109,,rachel.jones@company.org,(992) 434-1485,False
+Eve Brown,33.0,Engineering,South,55034.31,48928.11,1.7,0.334,,eve.brown@outlook.com,(686) 674-1144,False
+Ivy White,40.0,Marketing,West,94609.42,50184.87,4.9,0.281,,ivy.white@outlook.com,+1-959-843-6633,False
+Eve Davis,50.0,Hr,North,74089.77,17028.17,4.7,0.059,,eve.davis@yahoo.com,4534753843,True
+David Jones,53.0,Sales,North,91556.41,66674.52,1.7,0.166,,david.jones@company.org,(469) 550-8619,False
+Rachel Jones,48.0,Sales,East,64623.77,112165.17,2.9,0.097,,rachel.jones@outlook.com,+1-443-529-9061,False
+Ivy Williams,41.0,Hr,West,48828.54,8047.35,2.1,0.304,,ivy.williams@company.org,(346) 423-3954,False
+Carol Martinez,45.0,Engineering,North,39257.46,9997.79,2.2,0.056,,carol.martinez@gmail.com,+1-407-805-3161,True
+Noah Garcia,51.0,Sales,South,48849.42,119543.81,2.9,0.114,,noah.garcia@gmail.com,N/A,True
+Rachel Wilson,35.0,Sales,South,84601.11,100312.2,3.4,0.175,,rachel.wilson@yahoo.com,+1-909-170-7703,False
+Quinn Martinez,32.0,Sales,South,76211.3,3398.35,1.1,0.231,,quinn.martinez@yahoo.com,8492207201,True
+Grace Anderson,49.0,Engineering,North,52811.09,25612.28,1.7,0.046,2017-10-13,grace.anderson@outlook.com,(361) 849-8157,True
+Rachel Johnson,40.0,Engineering,East,65226.66,232.14,3.112820512820513,0.178,,rachel.johnson@company.org,5526242854,False
+Olivia Johnson,22.0,Engineering,South,71426.28,118474.78,4.5,0.346,,olivia.johnson@yahoo.com,+1-787-790-2889,False
+Hank Moore,24.0,Hr,South,50728.29,23876.99,5.0,0.0,,hank.moore@yahoo.com,+1-763-466-2194,False
+Olivia Smith,35.0,Sales,West,103198.81,19456.5,3.8,0.25,,olivia.smith@gmail.com,6734842557,True
+Mia Johnson,37.0,Finance,North,55536.41,22501.73,3.0,0.247,,mia.johnson@yahoo.com,9242681149,False
+Mia Jones,51.0,Sales,West,40201.95,51911.23,1.7,0.022,,mia.jones@outlook.com,+1-756-677-1539,True
+Eve Johnson,53.0,Sales,West,65441.18,38544.15,3.6,0.345,,eve.johnson@company.org,N/A,True
+Rachel Harris,22.0,Finance,South,76333.32,20391.32,4.2,0.254,,rachel.harris@outlook.com,+1-992-965-6090,False
+Leo Thomas,59.0,Engineering,East,48119.15,42289.09,4.0,0.204,,leo.thomas@yahoo.com,4422182038,True
+Leo Martinez,23.0,Finance,South,66758.17,20285.69,4.4,0.0,,leo.martinez@gmail.com,6877578828,True
+Carol Anderson,43.0,Hr,West,66256.44,54710.68,1.9,0.08,,carol.anderson@yahoo.com,9936636137,True
+Sam Williams,28.0,Hr,South,111117.56124999998,65627.57,1.1,0.021,2016-12-17,sam.williams@gmail.com,2197323378,True
+Grace Thomas,49.0,Sales,North,45782.83,74700.13,4.3,0.138,,grace.thomas@gmail.com,(308) 609-4254,True
+Alice Harris,48.0,Marketing,North,72432.77,35249.72,3.4,0.059,,alice.harris@yahoo.com,(851) 190-6500,False
+Frank Martinez,45.0,Sales,West,72988.75,31892.83,4.8,0.192,,frank.martinez@yahoo.com,(338) 868-7743,False
+Bob Wilson,29.0,Sales,West,93548.3,24915.64,2.4,0.07,,bob.wilson@gmail.com,+1-630-474-9951,False
+Ivy Brown,43.0,Engineering,North,75094.12,6824.23,2.5,0.151,,ivy.brown@outlook.com,(919) 275-2354,True
+David Wilson,35.0,Hr,South,70531.39,140530.83,3.1,0.203,,david.wilson@yahoo.com,+1-527-377-2276,True
+Rachel White,45.0,Finance,South,49090.57,4546.6,3.4,0.279,2016-08-03,rachel.white@outlook.com,N/A,False
+Carol Brown,22.0,Sales,West,69033.66,81190.4,4.6,0.111,,carol.brown@gmail.com,+1-475-846-7828,False
+David Taylor,3.5,Finance,West,56283.79,-10000.0,3.0,0.0,,david.taylor@gmail.com,+1-802-805-6744,False
+Carol Johnson,33.0,Finance,East,42719.32,84804.13,3.9,0.238,,carol.johnson@outlook.com,(468) 320-1652,False
+Paul Miller,34.0,Engineering,North,61360.53,68118.4,2.7,0.221,,paul.miller@yahoo.com,(359) 208-3693,False
+Frank Garcia,61.0,Hr,South,66215.33,14694.44,2.0,0.119,,frank.garcia@yahoo.com,7196387159,False
+Bob Martinez,43.0,Engineering,South,66215.33,11469.67,4.5,0.234,,bob.martinez@outlook.com,4948973070,False
+Frank Harris,25.0,Sales,North,35971.11,25362.9,1.2,0.345,2015-05-28,frank.harris@outlook.com,8838563023,True
+Alice Jackson,53.0,Hr,South,79857.49,71870.69,2.0,0.251,,alice.jackson@company.org,(535) 251-2494,True
+Grace Anderson,23.0,Sales,West,84494.92,16688.11,3.1,0.07,,grace.anderson@yahoo.com,+1-860-903-6427,True
+Grace White,47.0,Finance,North,70981.65,98947.47,3.112820512820513,0.305,2016-04-26,grace.white@company.org,5589340010,True
+Ivy Garcia,44.0,Hr,North,66215.33,83003.53,4.4,0.0,,ivy.garcia@gmail.com,+1-969-353-5877,False
+Hank Jones,39.0,Finance,South,27786.04,17346.68,4.9,0.217,,hank.jones@company.org,(715) 655-6281,False
+Olivia White,59.0,Engineering,North,77915.76,13602.43,1.3,0.243,,olivia.white@company.org,(460) 725-4209,False
+Frank Jackson,60.0,Marketing,North,84777.98,42185.68,4.0,0.046,,frank.jackson@gmail.com,9844271076,True
+Eve Moore,53.0,Engineering,West,70596.34,27593.73,5.0,0.232,2021-02-12,eve.moore@company.org,(596) 289-7078,True
+Grace Martinez,38.0,Finance,West,85936.95,7527.91,4.4,0.064,,grace.martinez@yahoo.com,(291) 848-2678,True
+Noah Thomas,48.0,Sales,East,54391.43,24216.59,1.9,0.121,,noah.thomas@gmail.com,4130937594,False
+Tina Williams,41.0,Finance,North,64779.56,10020.06,4.8,0.23,,tina.williams@yahoo.com,(333) 448-3907,True
+Rachel Williams,54.0,Marketing,North,46365.64,15603.09,2.8,0.251,,rachel.williams@yahoo.com,+1-557-326-4495,False
+Tina Williams,23.0,Sales,West,85846.0,59200.09,4.1,0.057,,tina.williams@outlook.com,+1-746-935-1916,False
+Jack Miller,58.0,Engineering,South,66215.33,26274.48,2.0,0.141,,jack.miller@outlook.com,9591478027,False
+Alice Jones,24.0,Marketing,North,86229.92,34877.34,4.4,0.331,,alice.jones@yahoo.com,(746) 304-7112,True
+Quinn Jackson,40.0,Finance,North,41235.8,4460.67,4.2,0.242,,quinn.jackson@company.org,+1-414-879-3762,True
+Rachel Martin,58.0,Finance,West,65378.07,86090.4,2.1,0.083,,rachel.martin@company.org,(263) 950-4641,False
+Mia Moore,46.0,Engineering,North,56505.23,142509.64500000002,3.0,0.05,2017-09-09,mia.moore@company.org,(944) 572-4434,True
+Noah Williams,46.0,Engineering,North,66215.33,30191.73,1.5,0.228,,noah.williams@gmail.com,2688799369,False
+Grace Garcia,79.5,Engineering,South,69386.37,-10000.0,1.7,0.29,,grace.garcia@company.org,+1-759-484-2661,False
+Grace Miller,24.0,Finance,East,79631.52,49403.85,4.8,0.154,2018-03-20,grace.miller@gmail.com,(247) 510-2129,True
+Ivy Harris,79.5,Marketing,South,74072.84,142509.64500000002,2.8,0.187,,ivy.harris@yahoo.com,+1-333-264-5178,False
+Carol Harris,60.0,Finance,South,66215.33,38120.69,2.6,0.148,,carol.harris@outlook.com,2446457642,True
+Carol White,56.0,Hr,West,36083.97,928.09,4.5,0.063,,carol.white@company.org,(673) 556-6877,True
+Carol White,51.0,Engineering,East,65634.74,28646.27,1.9,0.003,,carol.white@outlook.com,N/A,False
+Mia Anderson,56.0,Finance,North,75378.03,7503.72,4.6,0.109,,unknown@company.com,+1-255-971-9992,False
+Karen Brown,43.0,Finance,North,92589.3,36577.57,3.112820512820513,0.328,,karen.brown@gmail.com,(470) 492-8955,True
+Grace Harris,30.0,Marketing,South,67707.09,50019.54,3.4,0.236,,grace.harris@yahoo.com,9409620176,True
+Carol Martinez,24.0,Sales,West,50200.03,913.81,1.9,0.118,,carol.martinez@outlook.com,(370) 523-9078,True
+Hank Brown,36.0,Finance,South,49757.71,11877.85,3.6,0.27,,hank.brown@outlook.com,+1-520-523-1749,False
+Frank Moore,47.0,Finance,South,54916.74,79000.07,2.4,0.306,,frank.moore@yahoo.com,(950) 659-5016,False
+Jack Jones,36.0,Sales,West,61157.95,46661.04,4.7,0.258,2021-09-12,jack.jones@yahoo.com,4022691021,True
+David Taylor,52.0,Finance,South,74259.9,29059.07,4.0,0.23,,david.taylor@company.org,6617296908,True
+Alice Williams,36.0,Engineering,South,66215.33,8224.57,4.5,0.319,,alice.williams@gmail.com,+1-336-752-7461,False
+Jack Garcia,24.0,Engineering,North,89635.37,12549.65,3.2,0.0,,jack.garcia@yahoo.com,(280) 570-8277,True
+Rachel Harris,59.0,Marketing,West,68851.64,142509.64500000002,3.7,0.314,,rachel.harris@yahoo.com,+1-207-741-2072,False
+Ivy Harris,25.0,Finance,South,79643.17,104683.37,1.4,0.318,,ivy.harris@outlook.com,+1-605-625-1802,True
+Tina Anderson,46.0,Engineering,South,66215.33,21452.17,3.112820512820513,0.158,,tina.anderson@company.org,(791) 747-5402,False
+Carol Wilson,36.0,Engineering,East,78661.45,16780.29,2.9,0.102,,carol.wilson@outlook.com,9408147902,False
+Paul Martinez,29.0,Engineering,North,67353.33,67569.66,4.9,0.077,,unknown@company.com,+1-512-843-4836,True
+Ivy Garcia,42.0,Finance,South,82192.56,111593.15,4.1,0.14,,ivy.garcia@company.org,+1-994-842-4170,True
+Noah White,43.0,Finance,West,80292.84,39214.12,1.1,0.13,,noah.white@yahoo.com,+1-568-156-9185,False
+Noah Moore,23.0,Marketing,South,50109.84,126815.4,3.1,0.02,,noah.moore@yahoo.com,2642708893,False
+Alice Jones,54.0,Sales,West,57778.03,20413.24,1.5,0.327,,alice.jones@gmail.com,N/A,True
+Bob Anderson,50.0,Hr,South,19187.631250000013,25315.73,1.1,0.172,,bob.anderson@outlook.com,N/A,False
+Hank Davis,46.0,Marketing,North,64000.14,25307.12,3.5,0.026,,hank.davis@company.org,2593478613,False
+Hank Martin,29.0,Engineering,South,28293.82,9833.89,4.7,0.128,2017-10-19,hank.martin@yahoo.com,(563) 949-5783,True
+Sam Smith,27.0,Hr,South,47800.27,15893.82,2.5,0.043,,sam.smith@yahoo.com,N/A,False
+Noah Davis,29.0,Finance,West,81521.52,142509.64500000002,3.6,0.305,,noah.davis@outlook.com,+1-786-216-5389,True
+Noah Anderson,56.0,Sales,West,44756.44,41008.17,4.3,0.017,,noah.anderson@yahoo.com,+1-378-995-1646,True
+Quinn White,32.0,Engineering,East,39154.48,92203.86,3.112820512820513,0.118,,quinn.white@company.org,(323) 980-7919,True
+Jack Davis,30.0,Sales,North,69176.9,127873.47,2.4,0.247,2016-05-03,jack.davis@gmail.com,8052810930,True
+Sam Moore,61.0,Finance,South,66047.76,44196.15,1.7,0.041,,sam.moore@yahoo.com,(562) 373-7502,False
+Carol Davis,60.0,Marketing,South,31389.23,142509.64500000002,2.0,0.037,2018-10-07,carol.davis@outlook.com,+1-808-239-5922,False
+Hank Taylor,37.0,Marketing,North,59325.15,10324.59,3.3,0.21,,hank.taylor@company.org,(291) 462-2524,True
+Ivy Garcia,24.0,Finance,South,64666.76,142509.64500000002,4.3,0.072,,ivy.garcia@company.org,3818381356,False
+David Wilson,49.0,Hr,West,76234.16,14504.18,2.7,0.339,,david.wilson@company.org,+1-560-681-3328,False
+Paul Wilson,41.0,Sales,North,47256.93,85034.8,3.7,0.203,,paul.wilson@company.org,(586) 141-8020,True
+Jack Miller,60.0,Hr,South,59415.2,93687.2,1.9,0.063,,jack.miller@gmail.com,N/A,True
+Ivy Davis,40.0,Hr,West,56554.84,45240.97,4.5,0.239,2020-09-26,ivy.davis@company.org,+1-975-953-9700,False
+Sam Jackson,43.0,Engineering,North,66215.33,27707.23,3.8,0.046,2024-03-03,sam.jackson@gmail.com,+1-538-673-7985,True
+Alice Williams,43.0,Hr,South,76918.35,104860.13,3.8,0.228,2017-07-18,alice.williams@yahoo.com,2566862173,False
+Frank Williams,37.0,Engineering,East,76616.77,1373.49,4.0,0.279,,frank.williams@outlook.com,7251484517,True
+Noah Martinez,53.0,Hr,West,77422.59,2815.91,2.1,0.158,,noah.martinez@gmail.com,9981057605,False
+Mia Wilson,56.0,Sales,South,94315.08,64054.74,1.3,0.083,,mia.wilson@company.org,(743) 853-1795,False
+Hank Johnson,47.0,Sales,North,45600.59,14913.75,4.1,0.246,2024-06-01,hank.johnson@outlook.com,(747) 618-7853,True
+Olivia Garcia,56.0,Marketing,North,73317.86,8935.76,4.3,0.174,,olivia.garcia@yahoo.com,N/A,True
+Tina Williams,57.0,Sales,West,60150.68,52884.95,3.8,0.139,,tina.williams@company.org,9824737465,False
+Quinn Garcia,53.0,Engineering,West,50272.03,13019.65,3.112820512820513,0.156,,quinn.garcia@yahoo.com,(219) 491-6883,False
+Sam Miller,48.0,Finance,South,82172.03,14115.34,3.9,0.137,,sam.miller@gmail.com,(205) 415-8286,False
+Mia Jackson,47.0,Hr,South,43394.66,8383.24,4.8,0.223,,mia.jackson@yahoo.com,(628) 710-3258,False
+Hank Jackson,27.0,Engineering,West,79249.93,39123.46,1.4,0.137,,hank.jackson@company.org,6416113572,False
+Rachel Brown,37.0,Hr,North,87998.18,10040.25,3.112820512820513,0.0,2017-06-17,rachel.brown@company.org,(836) 374-2522,False
+David Smith,3.5,Hr,South,73518.28,-10000.0,2.1,0.304,2020-04-21,david.smith@yahoo.com,3123398645,True
+Paul Wilson,26.0,Sales,West,89603.74,39004.39,2.1,0.108,,unknown@company.com,3308638549,False
+Eve Miller,43.0,Sales,South,100365.05,40153.37,3.8,0.069,,eve.miller@company.org,(941) 389-1404,False
+Mia Davis,38.0,Sales,East,70602.5,90069.35,1.9,0.214,,mia.davis@yahoo.com,(943) 694-8982,True
+Ivy Martin,44.0,Engineering,North,66215.33,31058.05,3.2,0.09,,ivy.martin@yahoo.com,8813695718,False
+Frank White,26.0,Marketing,North,104416.45,7591.0,1.3,0.171,,frank.white@company.org,8706407241,False
+Hank Martin,56.0,Marketing,South,53791.41,34930.14,3.5,0.255,,hank.martin@outlook.com,+1-516-782-3877,True
+Paul Moore,58.0,Sales,East,59804.14,91285.91,1.9,0.039,,paul.moore@outlook.com,N/A,True
+Karen Williams,55.0,Engineering,South,103394.6,28913.74,1.3,0.025,,karen.williams@outlook.com,+1-718-393-9209,False
+Rachel Wilson,39.0,Sales,West,77352.68,5941.37,3.112820512820513,0.085,,rachel.wilson@company.org,(952) 811-9044,False
+Mia Martin,41.0,Sales,South,66333.71,13930.98,3.112820512820513,0.157,,unknown@company.com,9123017265,False
+Rachel Smith,57.0,Finance,West,53240.07,2660.73,3.2,0.328,,rachel.smith@company.org,(399) 934-7290,False
+Jack Harris,54.0,Marketing,South,50141.05,8323.48,4.8,0.083,2021-06-22,jack.harris@gmail.com,(989) 681-1530,True
+Eve Moore,56.0,Sales,North,53271.19,16423.75,2.7,0.123,,eve.moore@gmail.com,(947) 245-6707,False
+Mia Davis,23.0,Marketing,North,51527.24,142509.64500000002,2.1,0.274,,mia.davis@yahoo.com,2485574228,False
+Grace White,48.0,Engineering,North,61022.55,7547.72,2.1,0.324,,grace.white@outlook.com,(238) 189-2200,True
+Hank Harris,57.0,Sales,North,67767.05,38512.92,3.7,0.169,,hank.harris@company.org,+1-890-540-3937,True
+Leo Taylor,27.0,Marketing,South,71151.61,659.05,4.3,0.339,,leo.taylor@yahoo.com,3525930586,True
+Tina Wilson,54.0,Engineering,West,37726.56,15645.03,2.6,0.1,,tina.wilson@yahoo.com,N/A,False
+Carol Johnson,49.0,Sales,North,76725.04,8758.24,2.2,0.168,,carol.johnson@company.org,8687199783,False
+Sam Miller,61.0,Sales,West,92042.43,5237.0,2.2,0.136,,sam.miller@gmail.com,+1-420-568-4122,True
+Carol White,42.0,Hr,West,66215.33,6378.16,1.8,0.266,,carol.white@company.org,(711) 663-6530,False
+Noah Martin,47.0,Hr,West,74847.75,14283.48,4.1,0.218,,noah.martin@outlook.com,+1-534-425-8417,False
+Leo Davis,28.0,Sales,West,56263.46,4181.79,3.9,0.273,,leo.davis@gmail.com,(569) 357-5040,False
+Mia Martinez,33.0,Engineering,East,67082.14,15786.57,4.9,0.258,,mia.martinez@gmail.com,9999702035,True
+Alice Martinez,45.0,Finance,South,52068.0,42935.11,3.112820512820513,0.013,,alice.martinez@company.org,2888856289,False
+Quinn Martin,40.0,Sales,South,82488.28,53782.49,3.112820512820513,0.267,2024-03-25,quinn.martin@yahoo.com,(707) 990-3709,True
+Leo Taylor,51.0,Finance,South,54635.27,80435.72,4.8,0.035,,leo.taylor@yahoo.com,(496) 905-5937,False
+Quinn Williams,43.0,Engineering,South,66215.33,63654.81,3.112820512820513,0.126,,quinn.williams@yahoo.com,(997) 387-1959,True
+David Martinez,35.0,Hr,North,96778.18,20519.18,4.5,0.018,,david.martinez@yahoo.com,N/A,True
+David Jackson,60.0,Sales,North,66215.33,10578.52,3.112820512820513,0.326,,david.jackson@gmail.com,9607459376,False
+Sam Martin,34.0,Finance,South,75712.83,8121.09,2.7,0.305,,sam.martin@yahoo.com,3800599868,False
+Frank Johnson,45.0,Sales,North,51385.69,6264.05,4.9,0.064,,frank.johnson@outlook.com,+1-751-301-5312,False
+Jack White,51.0,Finance,North,88498.62,20933.73,2.4,0.063,,unknown@company.com,+1-231-514-8408,True
+Tina Smith,32.0,Engineering,East,68117.26,77835.45,4.5,0.322,,tina.smith@outlook.com,8948549412,True
+Quinn Miller,37.0,Sales,South,87804.4,71403.31,1.9,0.028,,quinn.miller@yahoo.com,4286128610,True
+Paul Smith,42.0,Sales,South,55450.98,112476.97,2.7,0.123,2022-09-15,paul.smith@gmail.com,+1-937-733-2036,False
+David Taylor,36.0,Hr,South,42304.09,3273.61,4.2,0.248,2022-09-15,david.taylor@outlook.com,+1-372-899-8492,True
+Grace Anderson,49.0,Hr,West,51853.4,132519.25,3.9,0.114,,grace.anderson@gmail.com,+1-893-762-7547,True
+Noah Anderson,24.0,Hr,South,71440.17,28251.73,2.7,0.0,,noah.anderson@outlook.com,(295) 515-7213,False
+Ivy Brown,27.0,Engineering,North,69409.4,134499.43,1.9,0.151,,ivy.brown@gmail.com,+1-234-401-1328,False
+Karen Johnson,30.0,Marketing,East,66157.04,84933.15,3.112820512820513,0.216,,karen.johnson@yahoo.com,2317677825,False
+Alice Jackson,50.0,Hr,West,66215.33,9417.74,3.6,0.145,2024-07-05,alice.jackson@yahoo.com,N/A,False
+Noah Martinez,54.0,Engineering,West,48082.16,1344.53,3.112820512820513,0.168,,noah.martinez@outlook.com,7315432089,False
+Sam Miller,39.0,Engineering,South,65094.39,1861.72,1.6,0.241,,sam.miller@company.org,+1-249-708-1785,True
+Tina Jones,34.0,Engineering,West,54852.96,47267.22,3.1,0.182,,unknown@company.com,+1-414-355-2110,False
+Mia Williams,33.0,Sales,West,111117.56124999998,13539.73,2.6,0.159,,mia.williams@outlook.com,7092705253,True
+Noah Johnson,29.0,Sales,South,62978.1,72112.73,3.6,0.085,,noah.johnson@gmail.com,+1-410-650-8130,True
+Olivia Miller,56.0,Finance,North,60518.65,62934.16,4.1,0.283,,olivia.miller@outlook.com,+1-892-756-7305,True
+Rachel Anderson,47.0,Engineering,South,97966.26,142509.64500000002,3.112820512820513,0.293,,rachel.anderson@yahoo.com,(848) 539-7609,False
+Tina White,28.0,Marketing,North,62938.28,11780.14,3.8,0.304,,tina.white@outlook.com,(644) 803-3192,True
+Olivia Brown,49.0,Finance,West,66215.33,142509.64500000002,3.112820512820513,0.251,,olivia.brown@gmail.com,(302) 391-2143,False
+Eve Smith,46.0,Sales,West,40158.17,96791.82,3.3,0.131,,eve.smith@outlook.com,+1-799-594-9328,False
+Hank Wilson,37.0,Marketing,North,98771.08,54463.41,2.4,0.033,2016-07-20,hank.wilson@gmail.com,+1-514-530-6428,True
+Jack Garcia,54.0,Sales,North,39665.65,8275.53,4.9,0.059,,unknown@company.com,+1-250-502-9043,True
+Ivy Williams,41.0,Marketing,South,77232.76,55227.98,1.3,0.003,,ivy.williams@yahoo.com,8713980005,True
+Ivy Johnson,43.0,Engineering,South,65845.65,31939.29,4.5,0.237,,ivy.johnson@gmail.com,+1-626-554-7230,True
+Tina Brown,43.0,Sales,North,80701.77,12719.12,3.9,0.159,,tina.brown@company.org,(929) 826-5511,False
+Rachel Anderson,37.0,Engineering,West,77054.11,4469.36,1.5,0.302,,rachel.anderson@yahoo.com,+1-404-373-3636,True
+David Jones,43.0,Finance,East,56125.98,114916.99,3.5,0.149,,david.jones@company.org,(950) 220-1480,True
+Eve Garcia,23.0,Sales,South,80343.8,13880.63,3.4,0.241,,eve.garcia@outlook.com,4479690385,False
+Ivy Wilson,50.0,Engineering,West,63689.08,19436.24,3.2,0.272,2024-05-22,ivy.wilson@yahoo.com,(939) 580-6246,True
+Rachel Martinez,38.0,Engineering,East,76410.54,10353.9,4.3,0.028,,unknown@company.com,(507) 145-2885,True
+Carol Martin,30.0,Marketing,East,94383.4,139306.36,3.8,0.086,,carol.martin@outlook.com,(361) 551-8479,False
+Ivy Thomas,43.0,Finance,West,73854.55,26775.06,4.5,0.062,,ivy.thomas@company.org,(520) 749-1950,False
+Grace Moore,30.0,Marketing,West,106663.85,26415.28,1.1,0.168,,grace.moore@gmail.com,8144449871,True
+Paul Harris,54.0,Finance,South,45934.16,43738.44,2.3,0.119,,paul.harris@company.org,5564751926,True
+Hank Wilson,26.0,Hr,West,54196.1,84255.16,3.4,0.252,,hank.wilson@outlook.com,7360836546,True
+Leo Wilson,25.0,Sales,West,53087.84,35424.25,2.1,0.199,,leo.wilson@company.org,(605) 129-4232,False
+Ivy Wilson,35.0,Finance,West,66215.33,27359.32,3.0,0.133,,ivy.wilson@gmail.com,+1-921-826-7025,False
+Carol Wilson,43.0,Engineering,South,77348.93,55720.74,2.4,0.042,,carol.wilson@company.org,+1-869-118-2681,False
+Alice Davis,45.0,Sales,South,44426.53,68410.83,4.7,0.044,,alice.davis@yahoo.com,+1-670-678-4984,True
+Mia Thomas,56.0,Finance,West,47332.84,11258.99,2.3,0.231,,mia.thomas@outlook.com,3890212621,True
+Hank Jackson,43.0,Sales,East,66215.33,26331.8,4.2,0.006,2015-10-18,hank.jackson@gmail.com,+1-656-346-4994,False
+Rachel Brown,43.0,Sales,North,80437.87,136183.84,3.112820512820513,0.0,,rachel.brown@gmail.com,(970) 813-2584,True
+Bob Johnson,43.0,Hr,South,66745.93,79800.27,5.0,0.087,,bob.johnson@yahoo.com,8064460321,True
+Grace Brown,45.0,Sales,South,33342.69,5496.8,4.7,0.0,,unknown@company.com,7720778863,False
+Paul Williams,27.0,Marketing,South,50734.63,6099.16,2.4,0.28,,paul.williams@company.org,(401) 568-2867,False
+Ivy White,57.0,Sales,West,28547.43,19554.39,4.2,0.139,,unknown@company.com,+1-863-211-3692,False
+Bob Smith,23.0,Engineering,West,74348.24,101971.2,3.4,0.186,,bob.smith@gmail.com,5374751777,True
+Grace Wilson,43.0,Sales,South,111117.56124999998,21305.32,2.6,0.333,,grace.wilson@company.org,2213249628,True
+Karen Miller,23.0,Sales,South,46954.47,6008.94,1.6,0.304,2016-01-09,karen.miller@gmail.com,(784) 629-3415,False
+Eve Wilson,35.0,Sales,West,103590.99,73373.69,2.0,0.012,,eve.wilson@yahoo.com,8176875679,True
+Olivia Harris,30.0,Engineering,West,96596.14,8489.18,3.2,0.234,,olivia.harris@outlook.com,4069872193,True
+David White,56.0,Engineering,East,34339.12,88662.55,2.4,0.08,,david.white@company.org,(716) 493-7859,False
+Bob Harris,42.0,Sales,North,74248.15,142509.64500000002,3.4,0.279,,bob.harris@outlook.com,+1-941-180-9204,False
+Olivia Martinez,58.0,Engineering,West,38934.48,61419.87,3.112820512820513,0.058,2019-08-17,olivia.martinez@company.org,+1-939-847-9849,True
+Noah Anderson,59.0,Marketing,South,52404.94,17440.0,1.3,0.0,,noah.anderson@gmail.com,9616345039,False
+Hank Davis,45.0,Sales,East,68300.16,30114.12,3.0,0.18,,hank.davis@company.org,9203502628,True
+Tina Martinez,51.0,Hr,South,85152.35,37294.73,1.1,0.095,,tina.martinez@company.org,+1-697-561-6379,False
+Olivia Brown,23.0,Sales,East,63395.84,113329.93,4.9,0.162,,olivia.brown@yahoo.com,(890) 865-9747,True
+Mia Brown,60.0,Engineering,East,62352.97,142509.64500000002,3.112820512820513,0.159,,mia.brown@gmail.com,2546957087,False
+Eve Miller,44.0,Hr,West,77275.15,5862.19,2.2,0.34,,unknown@company.com,+1-581-802-2376,True
+Karen Williams,22.0,Finance,West,59215.05,44122.23,3.6,0.026,,karen.williams@yahoo.com,+1-826-326-2705,True
+Quinn Wilson,54.0,Hr,West,29862.42,23655.98,2.3,0.011,,quinn.wilson@yahoo.com,+1-855-649-9808,True
+Grace Taylor,29.0,Engineering,North,65184.2,79302.51,4.4,0.0,,grace.taylor@company.org,9050515852,True
+Noah Garcia,43.0,Marketing,West,36300.3,11479.44,3.5,0.011,,noah.garcia@gmail.com,(951) 122-9267,False
+Hank Davis,43.0,Engineering,South,54351.72,18678.13,4.9,0.074,,hank.davis@outlook.com,9304560850,True
+Tina Moore,23.0,Engineering,West,74270.63,22010.34,1.3,0.094,,tina.moore@company.org,9690130715,True
+David Thomas,32.0,Marketing,West,103757.28,66875.45,2.5,0.224,,david.thomas@outlook.com,(862) 330-4387,False
+Eve Thomas,39.0,Hr,East,52261.95,45272.33,5.0,0.313,,eve.thomas@company.org,4459880594,False
+Karen Anderson,38.0,Hr,North,63073.45,44615.89,2.7,0.285,,karen.anderson@outlook.com,+1-733-169-9276,True
+Eve Martin,58.0,Engineering,West,70057.85,68838.87,2.3,0.304,,eve.martin@company.org,+1-259-350-2412,True
